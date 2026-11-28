@@ -1,12 +1,12 @@
 {
-  "versionName": "1.46.1",
-  "versionCode": 14601,
+  "versionName": "1.47.0",
+  "versionCode": 14700,
   "force": false,
-  "changelog": "### 修复：懒人「简介长图」被切成多张、显示不完整\n懒人听书的 `introRich` 把一张长海报切成多张 950×500 的竖条（常见 6–10 张），\n原来在简介面板里逐张显示，每张之间还有间距和圆角，看起来像被截断。\n\n改动：\n- `IntroContent` 新增 `imageGroups`：中间没有可见文字的连续图片归为一组；\n- 简介面板对多张一组的切片先竖向拼成一张 PNG 再显示（`IntroPosterMerger`），\n  点击进入全屏后可整体缩放；\n- 拼接失败（宽度不一致/下载失败/过长）自动退化为「无间距竖排」，不再出现断裂感；\n- 新增分组解析单测。",
-  "sha256": "59c2dcb09008df64172235f3c5acf9308615c35bffac3b3bada02257fd08ea8b",
+  "changelog": "### 新增：与其他应用同时播放\n设置 → 播放与缓存 → 新增「与其他应用同时播放」开关（默认关）。\n\n- 开启后，别的应用播放音乐/视频、导航提示音时，**不会暂停橘听**，两边同时出声；\n- 关闭时保持原有行为（其他应用抢音频焦点会暂停橘听）；\n- 开启时仍单独监听「拔耳机」，拔掉耳机自动暂停，避免外放；\n- 注意：开启后来电/系统提示音也不会自动暂停；设置下次加载音频生效。",
+  "sha256": "411848fe105deb58cd06ee9c3475e5daa7d6ba570a95a9ebfad765b05e2f779a",
   "size": 57434419,
-  "publishedAt": "2026-11-26T02:48:47Z",
+  "publishedAt": "2026-11-28T15:35:29Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.46.1/tingshu-1.46.1-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.47.0/tingshu-1.47.0-arm64.apk"
   ]
 }
