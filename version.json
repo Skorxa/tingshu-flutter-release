@@ -1,12 +1,12 @@
 {
-  "versionName": "1.47.0",
-  "versionCode": 14700,
+  "versionName": "1.48.0",
+  "versionCode": 14800,
   "force": false,
-  "changelog": "### 新增：与其他应用同时播放\n设置 → 播放与缓存 → 新增「与其他应用同时播放」开关（默认关）。\n\n- 开启后，别的应用播放音乐/视频、导航提示音时，**不会暂停橘听**，两边同时出声；\n- 关闭时保持原有行为（其他应用抢音频焦点会暂停橘听）；\n- 开启时仍单独监听「拔耳机」，拔掉耳机自动暂停，避免外放；\n- 注意：开启后来电/系统提示音也不会自动暂停；设置下次加载音频生效。",
-  "sha256": "411848fe105deb58cd06ee9c3475e5daa7d6ba570a95a9ebfad765b05e2f779a",
-  "size": 57434419,
-  "publishedAt": "2026-11-28T15:35:29Z",
+  "changelog": "### 新增：本地转写「智能标点」\n设置 →「播放与缓存」→「离线转写」新增「用模型补标点」开关。\n\n- 首次启用会下载 CT-Transformer 中英标点模型（INT8，约 72MB），与识别模型分开管理，可单独删除；\n- 开启后文稿由模型补标点，比原来的规则逗号更自然；\n- 关闭、未下载、下载失败或模型加载失败时，自动回退原规则标点，转写不中断；\n- 标点模式使用独立文稿缓存，切换后新转写的章节不会和旧缓存混用；\n- 已转好的文稿不受影响。\n\n### 新增：高精度识别模型（SenseVoice）\n设置 →「离线转写」新增「高精度识别（SenseVoice）」开关。\n\n- SenseVoice int8（中英日韩粤，约 228MB），非流式识别，比标准 26MB 中文 CTC 更准；\n- 自带标点，开启后无需再下载 CT 标点模型；\n- 与标准模型分开下载/删除/切换，文稿缓存按模型隔离；\n- 下载失败自动回退标准模型，不影响继续听书；\n- 8 Gen 5 / 8 Elite 等旗舰可用 4 线程 CPU 推理，低端机建议保持标准模型。",
+  "sha256": "beaf63e3c50274f2d263c8e342879c42d439c4fc27923c456e773b99c269e8d9",
+  "size": 57500339,
+  "publishedAt": "2026-11-29T15:08:29Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.47.0/tingshu-1.47.0-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.48.0/tingshu-1.48.0-arm64.apk"
   ]
 }
