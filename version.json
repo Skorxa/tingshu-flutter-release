@@ -1,12 +1,12 @@
 {
-  "versionName": "1.48.0",
-  "versionCode": 14800,
+  "versionName": "1.48.1",
+  "versionCode": 14801,
   "force": false,
-  "changelog": "### 新增：本地转写「智能标点」\n设置 →「播放与缓存」→「离线转写」新增「用模型补标点」开关。\n\n- 首次启用会下载 CT-Transformer 中英标点模型（INT8，约 72MB），与识别模型分开管理，可单独删除；\n- 开启后文稿由模型补标点，比原来的规则逗号更自然；\n- 关闭、未下载、下载失败或模型加载失败时，自动回退原规则标点，转写不中断；\n- 标点模式使用独立文稿缓存，切换后新转写的章节不会和旧缓存混用；\n- 已转好的文稿不受影响。\n\n### 新增：高精度识别模型（SenseVoice）\n设置 →「离线转写」新增「高精度识别（SenseVoice）」开关。\n\n- SenseVoice int8（中英日韩粤，约 228MB），非流式识别，比标准 26MB 中文 CTC 更准；\n- 自带标点，开启后无需再下载 CT 标点模型；\n- 与标准模型分开下载/删除/切换，文稿缓存按模型隔离；\n- 下载失败自动回退标准模型，不影响继续听书；\n- 8 Gen 5 / 8 Elite 等旗舰可用 4 线程 CPU 推理，低端机建议保持标准模型。",
-  "sha256": "beaf63e3c50274f2d263c8e342879c42d439c4fc27923c456e773b99c269e8d9",
+  "changelog": "### 修复\n- 文稿重复标点：SenseVoice 自带标点后又走了规则标点，出现「对，，」「哎。。」；\n  现在高精度模型不再二次补标点，规则标点也不会给已带标点的文本重复追加，\n  旧缓存读取时会自动合并重复标点。\n- 网盘 / WebDAV / AList 音频无法本地 AI 转写：这些源的章节不走 JS 音源协议，\n  现在按章节类型解析直链（115 / 夸克 / 百度 / 阿里 / AList / WebDAV / 喜马拉雅），\n  WebDAV 直接使用章节内联地址与请求头。",
+  "sha256": "31e1b2af3c6a065ed998705f0d9b404618a66ff6f1f69eabb96002321c898dce",
   "size": 57500339,
-  "publishedAt": "2026-11-29T15:08:29Z",
+  "publishedAt": "2026-11-29T15:45:46Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.48.0/tingshu-1.48.0-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.48.1/tingshu-1.48.1-arm64.apk"
   ]
 }
