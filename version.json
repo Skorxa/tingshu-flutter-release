@@ -1,12 +1,12 @@
 {
-  "versionName": "1.49.0",
-  "versionCode": 14900,
+  "versionName": "1.49.1",
+  "versionCode": 14901,
   "force": false,
-  "changelog": "### 优化：离线转写可靠性\n- 转写优先使用本地音频缓存（自动缓存/手动下载/上次未完成的转写音频），本地有就不再取远程地址、不再下载；\n- 模型下载支持取消与断点续传，杀 App/断网后从 `.part` 继续；新增「仅 Wi-Fi 下载模型」开关；\n- 下载前检查剩余空间，下载中可取消，进度重新进入页面仍可看到；\n- 文稿改为边转边写 JSONL + 完成标记，杀进程后能接着转，已出句子不重复；\n- 手动/自动转写统一串行，不再同时跑两个识别器；\n- SenseVoice 模型加载/识别失败时自动回退标准模型；\n- 缓存迁到应用支持目录，旧的临时缓存自动导入。",
-  "sha256": "a4322e9a54dcd637a5ddd09eb118a88b043a19f493576917368dfee2ec090093",
-  "size": 57582255,
-  "publishedAt": "2026-11-30T01:01:42Z",
+  "changelog": "### 修复：酷我章节文稿\n- 酷我文稿改用客户端接口获取，并补齐压缩、编码和逐字标签解码，修复部分章节无法读取文稿的问题；\n- 解码后的文稿沿用现有逐句时间轴显示，并过滤 AI 字幕声明；\n- 当前音源无文稿时，继续依次读取已配对版本、本地转写缓存和正在生成的转写内容。",
+  "sha256": "fe9d15476bf2d21efc67c8befcde764736d281f5fb0d953555013fc5ca2ab7d3",
+  "size": 57582243,
+  "publishedAt": "2026-12-01T04:47:50Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.49.0/tingshu-1.49.0-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.49.1/tingshu-1.49.1-arm64.apk"
   ]
 }
