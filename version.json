@@ -1,12 +1,12 @@
 {
-  "versionName": "1.50.0",
-  "versionCode": 15000,
+  "versionName": "1.51.0",
+  "versionCode": 15100,
   "force": false,
-  "changelog": "### 优化：统一应用界面\n- 统一发现、搜索、书架、设置及账号、音源、网盘页面的主题、卡片、字体层级与留白；\n- 明暗主题使用中性底色，封面取色保留为强调色与播放器氛围；\n- 改善窄屏、大字体和宽屏导航布局，保留现有设置、授权和播放交互；\n- 修复非 3:4 书封在缓存解码时被拉伸的问题，并补齐搜索音源选中状态的读屏语义；\n- 修复深色媒体查看页在浅色主题下的标题对比度，以及网盘与同步表单的大字体溢出。",
-  "sha256": "fa83d6315295dc1772164bf30d4d87bd05a05ceecd55f29f918824519de14b47",
-  "size": 57649023,
-  "publishedAt": "2026-12-01T12:33:40Z",
+  "changelog": "### 新增：懒人听书文稿来源\n- 文稿搜索新增「懒人听书」来源，可直接搜有声书并借用章节文稿，不需要启用 LX 脚本；\n- 优先取 QRC 逐字文稿，不可用时回退 LRC 逐句文稿；\n- 文稿按真实字时间逐字点亮，支持停顿、换行与 emoji；普通 LRC 保持原有整句显示；\n- 懒人听书 Key 保存在本机加密存储，可在文稿搜索页右上角配置或停用；\n- 借用文稿时按集号与章节名匹配，懒人听书目录按 50/页定位，避免错章。",
+  "sha256": "b1676941ba32070cca95b76981c6be39c7de280cd748a99469e342e042083af2",
+  "size": 57780095,
+  "publishedAt": "2026-12-01T14:36:40Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.50.0/tingshu-1.50.0-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.51.0/tingshu-1.51.0-arm64.apk"
   ]
 }
