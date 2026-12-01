@@ -1,12 +1,12 @@
 {
-  "versionName": "1.49.1",
-  "versionCode": 14901,
+  "versionName": "1.49.2",
+  "versionCode": 14902,
   "force": false,
-  "changelog": "### 修复：酷我章节文稿\n- 酷我文稿改用客户端接口获取，并补齐压缩、编码和逐字标签解码，修复部分章节无法读取文稿的问题；\n- 解码后的文稿沿用现有逐句时间轴显示，并过滤 AI 字幕声明；\n- 当前音源无文稿时，继续依次读取已配对版本、本地转写缓存和正在生成的转写内容。",
-  "sha256": "fe9d15476bf2d21efc67c8befcde764736d281f5fb0d953555013fc5ca2ab7d3",
-  "size": 57582243,
-  "publishedAt": "2026-12-01T04:47:50Z",
+  "changelog": "### 优化：播放界面\n- 重整播放页自适应布局，统一迷你播放器与全屏封面的转场；\n- 进度拖动时先本地预览，松手后一次性提交 seek；\n- 修正快速返回时的转场连续性，并支持减少动态效果偏好。",
+  "sha256": "7c8217accbd038e329b57353ad2f99bfa4e272f3949942b9c456dc38b67553d5",
+  "size": 57582911,
+  "publishedAt": "2026-12-01T08:04:58Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.49.1/tingshu-1.49.1-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.49.2/tingshu-1.49.2-arm64.apk"
   ]
 }
