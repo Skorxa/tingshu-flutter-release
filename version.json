@@ -1,12 +1,12 @@
 {
-  "versionName": "1.49.2",
-  "versionCode": 14902,
+  "versionName": "1.50.0",
+  "versionCode": 15000,
   "force": false,
-  "changelog": "### 优化：播放界面\n- 重整播放页自适应布局，统一迷你播放器与全屏封面的转场；\n- 进度拖动时先本地预览，松手后一次性提交 seek；\n- 修正快速返回时的转场连续性，并支持减少动态效果偏好。",
-  "sha256": "7c8217accbd038e329b57353ad2f99bfa4e272f3949942b9c456dc38b67553d5",
-  "size": 57582911,
-  "publishedAt": "2026-12-01T08:04:58Z",
+  "changelog": "### 优化：统一应用界面\n- 统一发现、搜索、书架、设置及账号、音源、网盘页面的主题、卡片、字体层级与留白；\n- 明暗主题使用中性底色，封面取色保留为强调色与播放器氛围；\n- 改善窄屏、大字体和宽屏导航布局，保留现有设置、授权和播放交互；\n- 修复非 3:4 书封在缓存解码时被拉伸的问题，并补齐搜索音源选中状态的读屏语义；\n- 修复深色媒体查看页在浅色主题下的标题对比度，以及网盘与同步表单的大字体溢出。",
+  "sha256": "fa83d6315295dc1772164bf30d4d87bd05a05ceecd55f29f918824519de14b47",
+  "size": 57649023,
+  "publishedAt": "2026-12-01T12:33:40Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.49.2/tingshu-1.49.2-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.50.0/tingshu-1.50.0-arm64.apk"
   ]
 }
