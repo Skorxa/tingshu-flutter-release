@@ -1,12 +1,12 @@
 {
-  "versionName": "1.53.0",
-  "versionCode": 15300,
+  "versionName": "1.53.1",
+  "versionCode": 15301,
   "force": false,
-  "changelog": "### 新增：北极文稿（酷我听书）\n- 文稿搜索新增内置「北极文稿」来源：直接搜索酷我听书专辑，按集取 TME AI 字幕，不需要 Key；\n- 与懒人听书并列参与手动挑书和自动匹配，同分时北极优先；列表标出「北极文稿 · 逐句」「懒人听书 · 逐字」；\n- 酷我系音源（北极等）没有实现文稿方法时，App 也会按章节 ID 兜底取稿。\n\n### 优化：借文稿匹配\n- 以集数为主判据、标题关键词确认同集，从中间开始听也能对上；\n- 能纠正候选版本多一集片头造成的整体偏移；集数对上但标题完全不像时不硬配；\n- 章节名里的原著集号与目录位置两种口径都会尝试，先命中的优先。\n\n### 修复：北极听书搜索\n- 北极听书改用酷我听书库搜索，原来查的是音乐专辑库，搜「剑来」回来一堆同名歌曲；\n- 修正听书库分页页码，第 2 页不再重复第 1 页。",
-  "sha256": "9f3c01983e58999a6127200aa4e3d1e292ee4dc472b5ed08b72a24e7875ec17b",
+  "changelog": "### 修复：北极文稿搜不到\n- 酷我听书搜索接口会按 UA 拦截，Dart 默认 UA 收到的是「该版本已停止运营」，\n  表现成搜索响应不完整、北极文稿整个来源失效；现在统一带客户端 UA 和 Referer；\n- 失败时把服务端的错误码与说明带到日志里，不再只报「响应不完整」。",
+  "sha256": "dba4296bbf6ef11f0ebeda3e745885e5e08310c4aba8e87f7f449358056adbee",
   "size": 57846119,
-  "publishedAt": "2026-12-02T12:39:27Z",
+  "publishedAt": "2026-12-02T12:58:44Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.0/tingshu-1.53.0-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.1/tingshu-1.53.1-arm64.apk"
   ]
 }
