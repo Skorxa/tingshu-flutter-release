@@ -1,12 +1,12 @@
 {
-  "versionName": "1.53.3",
-  "versionCode": 15303,
+  "versionName": "1.53.4",
+  "versionCode": 15304,
   "force": false,
-  "changelog": "### 修复：洛雪聚合源发现页加载失败\n- 把聚合源设为当前音源后，发现页会报「音源未开启」——发现页的两个接口\n  没有像搜索/目录那样把请求分发给成员脚本；现在会逐个尝试已启用的脚本；\n- 音源管理里聚合源归入「内置音源」分组，和喜马、喜马榜单、B站同级展示；\n  开关作用于全部成员脚本，脚本分组只保留真正导入的源，排序也不再被聚合项干扰。",
-  "sha256": "419d4dbd6478dc7135bedabbf069bed6af82d8d98d8a3840197c834acb1de3d2",
+  "changelog": "### 修复：已有文稿时误触发本地转写\n- 自动预转会先检查当前音源文稿和已匹配的借用文稿，有文稿就跳过 AI 转写；\n- 喜马等音源的纯文本文稿也作为已有文稿处理，在播放页可阅读，不再误触发转写。",
+  "sha256": "9cb39526c07ea082949d4c6c8911a15d6029a568f30d43ab777292a12937b684",
   "size": 57846119,
-  "publishedAt": "2026-12-02T14:26:17Z",
+  "publishedAt": "2026-12-02T15:12:23Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.3/tingshu-1.53.3-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.4/tingshu-1.53.4-arm64.apk"
   ]
 }
