@@ -1,12 +1,12 @@
 {
-  "versionName": "1.51.0",
-  "versionCode": 15100,
+  "versionName": "1.52.0",
+  "versionCode": 15200,
   "force": false,
-  "changelog": "### 新增：懒人听书文稿来源\n- 文稿搜索新增「懒人听书」来源，可直接搜有声书并借用章节文稿，不需要启用 LX 脚本；\n- 优先取 QRC 逐字文稿，不可用时回退 LRC 逐句文稿；\n- 文稿按真实字时间逐字点亮，支持停顿、换行与 emoji；普通 LRC 保持原有整句显示；\n- 懒人听书 Key 保存在本机加密存储，可在文稿搜索页右上角配置或停用；\n- 借用文稿时按集号与章节名匹配，懒人听书目录按 50/页定位，避免错章。",
-  "sha256": "b1676941ba32070cca95b76981c6be39c7de280cd748a99469e342e042083af2",
-  "size": 57780095,
-  "publishedAt": "2026-12-01T14:36:40Z",
+  "changelog": "### 新增：目录正序 / 倒序切换\n- 书籍目录页与播放目录页新增排序按钮，音源返回倒序时可一键切成正序；\n- 排序按「音源 + 书籍」记住，重新进入目录或重启应用后仍按所选顺序显示与播放；\n- 播放队列、自动下一集、续播定位和自动缓存都跟随所选顺序；\n- 切换排序时保留当前播放章节与进度，不会跳回第 1 集，也不会打断正在播放的音频；\n- 排序选择随设置同步（WebDAV）一起备份与恢复。\n\n### 修复：目录行错位\n- 目录行序号、标题与右侧状态图标按行居中，不再上下错位；\n- 音源未提供时长时不再保留空白的第二行，右侧缓存图标固定同列。",
+  "sha256": "b9bd8ed7075993846a52420f47ff1b6ce5369a8a685e533c50181b830608ba8f",
+  "size": 57846119,
+  "publishedAt": "2026-12-02T00:18:35Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.51.0/tingshu-1.51.0-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.52.0/tingshu-1.52.0-arm64.apk"
   ]
 }
