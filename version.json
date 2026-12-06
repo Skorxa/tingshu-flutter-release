@@ -2,10 +2,10 @@
   "versionName": "1.53.5",
   "versionCode": 15305,
   "force": false,
-  "changelog": "### 修复\n- 修复了一些已知问题",
-  "sha256": "bcf5839223dfddb95e51f727dd2bbfc82d987cbcfc88c880571ffa0253b2c2a0",
-  "size": 57846263,
-  "publishedAt": "2026-12-04T11:40:30Z",
+  "changelog": "Melora 独立模式：播放器/歌词/桌面歌词/歌单/下载/备份/自定义源",
+  "sha256": "99c46545427d63bf643db64ace8307a72eacd8f07b98944b1c61b6579fe20499",
+  "size": 58641550,
+  "publishedAt": "2026-12-06T03:01:42Z",
   "urls": [
     "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.5/tingshu-1.53.5-arm64.apk"
   ]
