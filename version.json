@@ -1,12 +1,12 @@
 {
-  "versionName": "1.53.6",
-  "versionCode": 15306,
+  "versionName": "1.53.7",
+  "versionCode": 15307,
   "force": false,
-  "changelog": "Melora 独立模式：播放器/歌词/桌面歌词/歌单/下载/备份/自定义源",
-  "sha256": "c13a24763bb6818a24d55a48bcf4e54a609165e14733711e6b18cef521d962ab",
-  "size": 58641546,
-  "publishedAt": "2026-12-06T03:52:52Z",
+  "changelog": "新增 Melora 设置内返回橘听模式；包含下载管理、诊断信息等收口改动",
+  "sha256": "9f5243e79bbe8e6cd5092384bb0161563514cc6994448b96e4a97aa784d93329",
+  "size": 58641602,
+  "publishedAt": "2026-12-06T04:05:00Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.6/tingshu-1.53.6-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.7/tingshu-1.53.7-arm64.apk"
   ]
 }
