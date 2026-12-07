@@ -1,12 +1,12 @@
 {
-  "versionName": "1.53.8",
-  "versionCode": 15308,
+  "versionName": "1.53.9",
+  "versionCode": 15309,
   "force": false,
-  "changelog": "书架新增常驻追更设置入口；修复 1.53.7 追更入口不可见问题",
-  "sha256": "55d9fbd6cd6c27cb17e4916ba48589e887d383ffe541675294007c4ffc4c9fb9",
+  "changelog": "修复书架长按菜单追更项被底部弹层裁切；追更项上移且菜单可滚动",
+  "sha256": "9ccc5a6ad091dae06758b6de0c22e68b45da1a70d507f7ac2493315d1915e160",
   "size": 58641602,
-  "publishedAt": "2026-12-07T09:10:03Z",
+  "publishedAt": "2026-12-07T14:52:47Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.8/tingshu-1.53.8-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.9/tingshu-1.53.9-arm64.apk"
   ]
 }
