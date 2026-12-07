@@ -1,12 +1,12 @@
 {
-  "versionName": "1.53.9",
-  "versionCode": 15309,
+  "versionName": "1.53.10",
+  "versionCode": 15310,
   "force": false,
-  "changelog": "修复书架长按菜单追更项被底部弹层裁切；追更项上移且菜单可滚动",
-  "sha256": "9ccc5a6ad091dae06758b6de0c22e68b45da1a70d507f7ac2493315d1915e160",
+  "changelog": "网盘支持手动把当前文件夹认定为有声书目录；修复书架长按追更项裁切",
+  "sha256": "d036f13db81d3194dfde7e6163ec65134714a960328dc5554af03de06bd800a3",
   "size": 58641602,
-  "publishedAt": "2026-12-07T14:52:47Z",
+  "publishedAt": "2026-12-07T15:07:21Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.9/tingshu-1.53.9-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.10/tingshu-1.53.10-arm64.apk"
   ]
 }
