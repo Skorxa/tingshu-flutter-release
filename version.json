@@ -1,12 +1,12 @@
 {
-  "versionName": "1.53.7",
-  "versionCode": 15307,
+  "versionName": "1.53.8",
+  "versionCode": 15308,
   "force": false,
-  "changelog": "新增 Melora 设置内返回橘听模式；包含下载管理、诊断信息等收口改动",
-  "sha256": "9f5243e79bbe8e6cd5092384bb0161563514cc6994448b96e4a97aa784d93329",
+  "changelog": "书架新增常驻追更设置入口；修复 1.53.7 追更入口不可见问题",
+  "sha256": "55d9fbd6cd6c27cb17e4916ba48589e887d383ffe541675294007c4ffc4c9fb9",
   "size": 58641602,
-  "publishedAt": "2026-12-06T04:05:00Z",
+  "publishedAt": "2026-12-07T09:10:03Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.7/tingshu-1.53.7-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.8/tingshu-1.53.8-arm64.apk"
   ]
 }
