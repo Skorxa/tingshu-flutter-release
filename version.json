@@ -1,12 +1,12 @@
 {
-  "versionName": "1.53.10",
-  "versionCode": 15310,
+  "versionName": "1.53.11",
+  "versionCode": 15311,
   "force": false,
-  "changelog": "网盘支持手动把当前文件夹认定为有声书目录；修复书架长按追更项裁切",
-  "sha256": "d036f13db81d3194dfde7e6163ec65134714a960328dc5554af03de06bd800a3",
-  "size": 58641602,
-  "publishedAt": "2026-12-07T15:07:21Z",
+  "changelog": "AI 文稿与已匹配字幕可双向切换；手动匹配支持按目录选集",
+  "sha256": "bbd5f44d6cbc2cf7aeeae577103f95b5e60a11fbf392e0f9fdeea47d043f207b",
+  "size": 58641606,
+  "publishedAt": "2026-12-07T15:43:57Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.10/tingshu-1.53.10-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.11/tingshu-1.53.11-arm64.apk"
   ]
 }
