@@ -1,12 +1,12 @@
 {
-  "versionName": "1.53.11",
-  "versionCode": 15311,
+  "versionName": "1.53.12",
+  "versionCode": 15312,
   "force": false,
-  "changelog": "AI 文稿与已匹配字幕可双向切换；手动匹配支持按目录选集",
-  "sha256": "bbd5f44d6cbc2cf7aeeae577103f95b5e60a11fbf392e0f9fdeea47d043f207b",
-  "size": 58641606,
-  "publishedAt": "2026-12-07T15:43:57Z",
+  "changelog": "新增喜马拉雅、七猫文稿源；手动匹配支持目录选集；AI/匹配字幕双向切换",
+  "sha256": "a08c06bc0beb540e1c2daf2345abfbfd33f177da67ec6b0e2df087accd1297b2",
+  "size": 58707142,
+  "publishedAt": "2026-12-09T09:56:00Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.11/tingshu-1.53.11-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.12/tingshu-1.53.12-arm64.apk"
   ]
 }
