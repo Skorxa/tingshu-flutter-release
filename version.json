@@ -1,12 +1,12 @@
 {
-  "versionName": "1.53.13",
-  "versionCode": 15313,
+  "versionName": "1.53.14",
+  "versionCode": 15314,
   "force": false,
-  "changelog": "### 修复：喜马取流与风控\n- 听时查询失败不再阻断播放/下载；移除自动领取听时与循环领取，仅保留手动领取一次\n- 401 与 403 分开处理，403 不再误判登录过期清空缓存；登录 POST 不再重试\n- 听时查询串行去重、重试时重新生成签名；处理「请勿重复请求」、地区无版权、内容下架等错误码\n- 播放复用已验证直链，文稿接口加内存缓存，被限流时不再立即重试\n- 自动缓存识别「操作频繁」提示音频并回溯清理已误缓存文件，播放前校验旧缓存\n- 喜马自动缓存跳过正在播放的当前集，播放被限流时联动缓存冷却\n\n### 新增：文稿与音源\n- 新增飞鸟/吾爱系 JS 音源：喜马、酷我 K1/K2、蜻蜓、懒人 Y15/LR2、飞鸟番茄等（订阅下发）\n- 原生 JS 音源实现 getLyrics 后可参与借文稿匹配，手动/自动文稿搜索可选\n- 飞鸟喜马/酷我/番茄 JS 源补齐文稿输出\n\n### 新增：元气网关番茄内置源\n- 内置元气网关鉴权：P-256 设备注册（trusted/legacy）、token 持久化与自动续期、请求签名\n- 内置 CENC MP4 解密，番茄加密音频解密后本地缓存播放\n- 新增 uni.yuanqi.call JS 网关桥",
-  "sha256": "7dc126ae7e22277caaaac682b595b642ce29f14ba2d4c99f3461c114ea6898a1",
-  "size": 61535070,
-  "publishedAt": "2026-12-28T09:46:25Z",
+  "changelog": "### 新增：喜马 AI 逐词文稿\n- 内置喜马源接入官方 `mobile-playpage/playpage/tabs/v2` 文稿：逐词时间轴、自然段合并、QRC 逐词高亮\n- AES-ECB 解密 `docUrl`、DES-ECB 解密正文，新增 `cos.tx` CDN 镜像回退\n- 保留旧 `/revision/track/simple` 文稿接口作为兜底\n- 增加服务器时钟偏移，修正设备时间偏差导致的签名与 `ts-` 时间戳错误",
+  "sha256": "8b92038da61fdb880a84f44f473c3ee10db2ef34ee6d7295d10ac13482e974fc",
+  "size": 63382281,
+  "publishedAt": "2027-01-01T08:53:09Z",
   "urls": [
-    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.13/tingshu-1.53.13-arm64.apk"
+    "https://github.com/Skorxa/tingshu-flutter-release/releases/download/v1.53.14/tingshu-1.53.14-arm64.apk"
   ]
 }
